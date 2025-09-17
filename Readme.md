@@ -2,18 +2,7 @@
 
 Our "Government Billing and Invoicing System" represents a pinnacle of efficiency and modernity in managing financial transactions and invoicing for government agencies. This project is built on the robust Ionic React framework, offering a responsive, cross-platform application accessible on various devices.
 
-## Team Name : AlgoAllies
 
-## Team Leader : [@ManasMadan](https://github.com/ManasMadan)
-
-## Team
-
-- Meghna Malasi - 2022UCS1611
-- Krish Gupta - 2022UIC3507
-- Tanish Saxena - 2022UIC3511
-- Manas Madan - 2022UIC3533
-- Ayush Arora - 2022UIC3538
-- Devansh Behl - 2022UIC3582
 
 ## Links
 
